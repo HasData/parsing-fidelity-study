@@ -1,5 +1,9 @@
 # Parsing Fidelity Study
 
+Published by HasData, the company behind the [Web Scraping API](https://hasdata.com/apis/web-scraping-api?utm_source=github&utm_medium=syndication&utm_campaign=parsing-fidelity-study).
+
+[Get an API key](https://app.hasdata.com/sign-up?utm_source=github&utm_medium=syndication&utm_campaign=parsing-fidelity-study) | [API documentation](https://docs.hasdata.com/apis/web-scraping-api/quickstart?utm_source=github&utm_medium=syndication&utm_campaign=parsing-fidelity-study)
+
 ![HasData, one of the vendors measured and the company that ran the study](banner.png)
 
 Five web scraping APIs asked to extract the same structured data from the same pages through their own native mechanisms, graded field by field against locally parsed ground truth. This is the study behind the parsing column of [our web scraping APIs comparison](https://hasdata.com/blog/best-web-scraping-apis?utm_source=github&utm_medium=syndication&utm_campaign=best-web-scraping-apis&utm_content=parsing-fidelity-study-readme).
