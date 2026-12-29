@@ -4,6 +4,10 @@
 
 Five web scraping APIs asked to extract the same structured data from the same pages through their own native mechanisms, graded field by field against locally parsed ground truth. This is the study behind the parsing column of [our web scraping APIs comparison](https://hasdata.com/blog/best-web-scraping-apis?utm_source=github&utm_medium=syndication&utm_campaign=best-web-scraping-apis&utm_content=parsing-fidelity-study-readme).
 
+The HasData rows in this study were collected with `extractRules` in the [HasData Web Scraping API](https://hasdata.com/apis/web-scraping-api?utm_source=github&utm_medium=syndication&utm_campaign=best-web-scraping-apis&utm_content=parsing-fidelity-study-readme-link), which maps field names to CSS selectors.
+
+[API documentation](https://docs.hasdata.com/apis/web-scraping-api/features/structured-data-extraction?utm_source=github&utm_medium=syndication&utm_campaign=best-web-scraping-apis&utm_content=parsing-fidelity-study-readme-link)
+
 ## Table of Contents
 
 - [Method](#method)
