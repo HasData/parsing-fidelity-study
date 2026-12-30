@@ -1,4 +1,4 @@
-"""Parsing-fidelity study for best-web-scraping-apis (sheet row 511).
+"""Parsing-fidelity study for the best-web-scraping-apis article.
 
 Two sandbox targets with exact ground truth, three runs per vendor per target,
 each vendor queried through its own native extraction mechanism:
@@ -17,7 +17,7 @@ Targets:
 - quotes.toscrape.com/js/ (JS-rendered): 10 quotes x text/author
 
 Usage: python run_study.py   (keys from environment variables, see README)
-Raw responses land next to this script as raw/{vendor}-{target}-run{n}.json
+Raw responses land next to this script as raw-fresh/{vendor}-{target}-run{n}.json
 """
 import requests, json, os, time, pathlib, sys
 
